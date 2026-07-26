@@ -2,6 +2,8 @@
 
 //! RISC-V architecture support for the kernel.
 
+pub mod trap;
+
 #[cfg(target_arch = "riscv64")]
 use core::arch::asm;
 

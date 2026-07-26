@@ -45,7 +45,7 @@ Change these assumptions here before implementation if the project targets real 
 
 ## Milestone 2 — Traps, exceptions, and interrupts
 
-- [ ] Define the supervisor trap-frame layout
+- [x] Define the supervisor trap-frame layout
 - [ ] Add trap entry and return assembly
 - [ ] Configure `stvec` and supervisor status registers
 - [ ] Decode and report synchronous exceptions
